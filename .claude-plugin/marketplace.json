@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "6529-lfg",
+  "owner": {
+    "name": "Tharwin (6529 LFG)",
+    "url": "https://www.6529lfg.xyz"
+  },
+  "metadata": {
+    "description": "Official 6529 LFG read-only plugin for 6529 Chain, Identities, Validators, Main Stage & 6529 NFTs"
+  },
+  "plugins": [
+    {
+      "name": "6529-lfg",
+      "description": "Read-only 6529 Chain, Identity, Validator, Main Stage & NFT explorer via 6529 LFG MCP (OAuth 2.1) with interactive cards and domain skills.",
+      "version": "1.2.1",
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "6529-lfg": {
+      "type": "http",
+      "url": "https://mcp.6529lfg.xyz/mcp"
+    }
+  }
+}

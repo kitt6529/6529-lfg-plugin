@@ -1,0 +1,20 @@
+{
+  "name": "6529-lfg",
+  "version": "1.2.1",
+  "description": "Read-only 6529 Chain, Identity, Validator, Main Stage & NFT explorer via 6529 LFG MCP (OAuth 2.1) with interactive cards and domain skills.",
+  "author": {
+    "name": "Tharwin (6529 LFG)",
+    "url": "https://www.6529lfg.xyz"
+  },
+  "homepage": "https://www.6529lfg.xyz/account/api",
+  "repository": "https://github.com/kitt6529/6529-lfg-plugin",
+  "license": "MIT",
+  "keywords": [
+    "6529",
+    "6529-chain",
+    "tdh",
+    "validator",
+    "nft",
+    "mcp"
+  ]
+}

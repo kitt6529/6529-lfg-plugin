@@ -1,0 +1,18 @@
+{
+  "name": "6529-lfg",
+  "displayName": "6529 LFG",
+  "description": "Read-only 6529 Chain, Identity, Validator, Main Stage & NFT explorer via 6529 LFG MCP (OAuth 2.1) with interactive cards and domain skills.",
+  "version": "1.2.1",
+  "author": {
+    "name": "Tharwin (6529 LFG)",
+    "url": "https://www.6529lfg.xyz"
+  },
+  "homepage": "https://www.6529lfg.xyz/account/api",
+  "repository": "https://github.com/kitt6529/6529-lfg-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check my 6529 portfolio, TDH rate, and active OpenSea offers on my NFTs",
+    "Check my 6529 validator health, 30-day TDH signatures, and recent awards",
+    "Summarize today's 6529 Chain pulse, Main Stage leaders, and NFT market floors"
+  ]
+}
