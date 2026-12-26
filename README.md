@@ -50,7 +50,7 @@ claude plugin install 6529-lfg@6529-lfg
 
 ### 3. Claude.ai, ChatGPT, Cursor & Other MCP Clients (MCP Server only)
 
-All **26 read-only tools**, **4 prompt templates**, **`lfg://guide/6529`**, and **interactive SEP-1865 MCP App cards (`ui://lfg/card.html`)** are served directly by the remote MCP endpoint — no plugin install required:
+All **28 read-only tools**, **4 prompt templates**, **`lfg://guide/6529`**, and **interactive SEP-1865 MCP App cards (`ui://lfg/card.html`)** are served directly by the remote MCP endpoint — no plugin install required:
 
 - **OAuth 2.1 Remote MCP URL:** `https://mcp.6529lfg.xyz/mcp`
 - **API Key (scripts / Cursor / Claude Code):** generate a key and copy client snippets at [www.6529lfg.xyz/account/api](https://www.6529lfg.xyz/account/api).
@@ -60,10 +60,10 @@ All **26 read-only tools**, **4 prompt templates**, **`lfg://guide/6529`**, and 
 ## What the Plugin Includes
 
 ### Remote MCP Server (`https://mcp.6529lfg.xyz/mcp`)
-- **26 Read-Only Tools across 5 Domains:**
+- **28 Read-Only Tools across 5 Domains:**
   - **Chain & Forensics:** `lfg_overview`, `lfg_blocks`, `lfg_block`, `lfg_tx`, `lfg_transactions`, `lfg_activity`, `lfg_chain_feed`, `lfg_days`, `lfg_day`
-  - **Identities & TAP Wallets:** `lfg_identities`, `lfg_profile`, `lfg_raters`, `lfg_wallet_summary`, `lfg_wallets_report`
-  - **Validator Ops:** `lfg_validators`, `lfg_proposed`, `lfg_made`, `lfg_awards`
+  - **Identities, Briefs & TAP Wallets:** `lfg_identities`, `lfg_profile`, `lfg_briefs`, `lfg_raters`, `lfg_wallet_summary`, `lfg_wallets_report`
+  - **Validators & AI Nodes:** `lfg_validators`, `lfg_nodes`, `lfg_proposed`, `lfg_made`, `lfg_awards`
   - **NFT Market & Main Stage:** `lfg_nft_prices`, `lfg_nft_offers`, `lfg_nft_sales`, `lfg_mainstage_round`, `lfg_mainstage_votes`
   - **Personal (`me` opt-in):** `lfg_my_overview`, `lfg_my_validator`, `lfg_my_offers`
 - **Interactive MCP App (`ui://lfg/card.html`):** Live visual inline cards + Explorer for Chain, My 6529, Validator, My Offers, TAP Wallets, NFT Market, and Main Stage — including a live session strip showing your auth method, scopes, remaining daily quota, and a 1-click **Manage / Disconnect** link.

@@ -2,7 +2,7 @@
   "name": "6529-lfg",
   "displayName": "6529 LFG",
   "description": "Read-only 6529 Chain, Identity, Validator, Main Stage & NFT explorer via 6529 LFG MCP (OAuth 2.1) with interactive cards and domain skills.",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": {
     "name": "Tharwin (6529 LFG)",
     "url": "https://www.6529lfg.xyz"

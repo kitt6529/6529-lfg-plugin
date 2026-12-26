@@ -15,7 +15,8 @@ Use this workflow to build accurate, quota-efficient dossiers on any 6529 collec
 1. Resolve handle, wallet, or 32-byte principal with `lfg_identities(q="<query>", exact=true|false, ranks=true)` (`2u`).
    - Extract `principal` (`0x` + 64 hex), `handle`, `wallets[]`, `level`, `tdh`, `tdh_rate`, `rep`, `nic`, and NFT counts (`memes`, `gradients`, `nextgen`).
 2. For profile bio, links, classification, statements, and Rep categories, call `lfg_profile(principal=...)` (`1u`).
-3. For who rated them (or who they rated), call `lfg_raters(principal=..., direction="received" | "given", limit=15)` (`2u`).
+3. For curated AI profile briefs/signals on tracked profiles (e.g., `punk6529`), call `lfg_briefs(handle="punk6529", topic=..., lang="en"|"cs")` (`1u`, or omit `handle` to list tracked profiles).
+4. For who rated them (or who they rated), call `lfg_raters(principal=..., direction="received" | "given", limit=15)` (`2u`).
 
 ## 3. TAP Consolidation & Wallet Roles
 - Distinguish **Ethereum L1 consolidation** (up to 3 wallets linked for TDH, or 4 when bilateral links were registered on or after 15 Oct 2026 00:00 UTC) from **6529 Chain identity** (up to 16 bound wallets under one 32-byte `principal`). On-chain **Level** = `LEVEL(REP + TDH)` (no xTDH; +4% floored recurrence above L100 up to L1910).
