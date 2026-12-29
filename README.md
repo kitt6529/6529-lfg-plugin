@@ -50,7 +50,7 @@ claude plugin install 6529-lfg@6529-lfg
 
 ### 3. Claude.ai, ChatGPT, Cursor & Other MCP Clients (MCP Server only)
 
-All **28 read-only tools**, **4 prompt templates**, **`lfg://guide/6529`**, and **interactive SEP-1865 MCP App cards (`ui://lfg/card.html`)** are served directly by the remote MCP endpoint — no plugin install required:
+All **32 read-only tools**, **4 prompt templates**, **`lfg://guide/6529`**, and **interactive SEP-1865 MCP App cards (`ui://lfg/card.html`)** are served directly by the remote MCP endpoint — no plugin install required:
 
 - **OAuth 2.1 Remote MCP URL:** `https://mcp.6529lfg.xyz/mcp`
 - **API Key (scripts / Cursor / Claude Code):** generate a key and copy client snippets at [www.6529lfg.xyz/account/api](https://www.6529lfg.xyz/account/api).
@@ -60,11 +60,11 @@ All **28 read-only tools**, **4 prompt templates**, **`lfg://guide/6529`**, and 
 ## What the Plugin Includes
 
 ### Remote MCP Server (`https://mcp.6529lfg.xyz/mcp`)
-- **28 Read-Only Tools across 5 Domains:**
-  - **Chain & Forensics:** `lfg_overview`, `lfg_blocks`, `lfg_block`, `lfg_tx`, `lfg_transactions`, `lfg_activity`, `lfg_chain_feed`, `lfg_days`, `lfg_day`
+- **32 Read-Only Tools across 5 Domains (29 public + 3 `me`):**
+  - **Chain & Forensics:** `lfg_overview`, `lfg_blocks`, `lfg_block`, `lfg_votes`, `lfg_tx`, `lfg_transactions`, `lfg_activity`, `lfg_chain_feed`, `lfg_days`, `lfg_day`
   - **Identities, Briefs & TAP Wallets:** `lfg_identities`, `lfg_profile`, `lfg_briefs`, `lfg_raters`, `lfg_wallet_summary`, `lfg_wallets_report`
-  - **Validators & AI Nodes:** `lfg_validators`, `lfg_nodes`, `lfg_proposed`, `lfg_made`, `lfg_awards`
-  - **NFT Market & Main Stage:** `lfg_nft_prices`, `lfg_nft_offers`, `lfg_nft_sales`, `lfg_mainstage_round`, `lfg_mainstage_votes`
+  - **Validators, Voting & AI Nodes:** `lfg_validators`, `lfg_validator_votes`, `lfg_network_voting`, `lfg_nodes`, `lfg_proposed`, `lfg_made`, `lfg_awards`
+  - **NFT Market & Main Stage:** `lfg_nft_prices`, `lfg_nft_offers`, `lfg_nft_sales`, `lfg_nft_card_stats`, `lfg_mainstage_round`, `lfg_mainstage_votes`
   - **Personal (`me` opt-in):** `lfg_my_overview`, `lfg_my_validator`, `lfg_my_offers`
 - **Interactive MCP App (`ui://lfg/card.html`):** Live visual inline cards + Explorer for Chain, My 6529, Validator, My Offers, TAP Wallets, NFT Market, and Main Stage — including a live session strip showing your auth method, scopes, remaining daily quota, and a 1-click **Manage / Disconnect** link.
 - **Resources & Prompts:** `lfg://guide/6529`, `lfg://me/quota`, `validator_health_check`, `identity_dossier`, `mainstage_round_brief`, `daily_chain_digest`.
@@ -73,8 +73,8 @@ All **28 read-only tools**, **4 prompt templates**, **`lfg://guide/6529`**, and 
 | Skill | Purpose |
 | :--- | :--- |
 | `lfg-identity-wallets` | Identity dossiers, Rep/NIC ratings, L1 vs chain consolidation & TAP wallet roles |
-| `lfg-validator-ops` | Live voting telemetry, 7d/30d TDH signatures, Gold/Silver medals, versions & awards |
-| `lfg-nft-mainstage` | NFT floors, OpenSea offer books, ETH/WETH sales, personal offers & Main Stage voting |
+| `lfg-validator-ops` | Live voting telemetry, 24h health, 7d/30d TDH signatures, versions & awards |
+| `lfg-nft-mainstage` | NFT floors, card mint cohorts & retention, OpenSea offer books, ETH/WETH sales, personal offers & Main Stage voting |
 | `lfg-chain-forensics` | Blocks, transactions, RS19 `OPS` codes, canonical `/v1/feed` & cross-chain Layer 3 Activity |
 
 ### Always-On Agent Rules (`rules/AGENTS.md`)
